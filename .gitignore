@@ -15,3 +15,23 @@
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+
+
+# Executable files
+*.exe
+*.out
+*.test
+
+# Go build files
+/bin/
+/build/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
