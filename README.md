@@ -109,7 +109,7 @@ Contoh:
 
 
 ```bash
-go run main.go
+go run tugas.go
 ```
 
 ## Tujuan
