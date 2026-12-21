@@ -107,17 +107,6 @@ Contoh:
 - Input: 1234
 - Output: 4
 
-## Teknologi
-- Bahasa pemrograman Go
-- Visual Studio Code
-- Git dan GitHub
-
-## Cara Menjalankan Program
-
-1. Pastikan Go sudah terinstall.
-2. Clone atau download repository ini.
-3. Buka folder project di Visual Studio Code.
-4. Jalankan program melalui terminal dengan perintah:
 
 ```bash
 go run main.go
