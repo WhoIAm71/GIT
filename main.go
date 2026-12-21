@@ -21,7 +21,7 @@ func main() {
 	totalBelanja := hargaSatuan * jumlahBarang
 	uangKembalian := uangDibayar - totalBelanja
 
-	fmt.Print("Nama barang: ", namaBarang)
-	fmt.Print("Total belanja:", totalBelanja)
-	fmt.Print("Uang kembalian: ", uangKembalian)
+	fmt.Println("Nama barang: ", namaBarang)
+	fmt.Println("Total belanja:", totalBelanja)
+	fmt.Println("Uang kembalian: ", uangKembalian)
 }
